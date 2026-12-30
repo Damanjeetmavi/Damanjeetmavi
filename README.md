@@ -21,4 +21,4 @@ AWS EC2 · Linux · Networking and TCP/IP · SSH · iptables
 Building an Active Directory home lab
 
 ## Contact
-[LinkedIn](https://www.linkedin.com/in/damanjeet-mavi-9056252a6/) · [Email](mailto:damanjeetmavi2006@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/damanjeet-mavi-9056252a6/) · Email: damanjeetmavi2006@gmail.com
