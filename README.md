@@ -1,7 +1,7 @@
 # Hi, I'm Daman 👋
 
 Third-year **Network and IT Security** student at Ontario Tech University,
-looking for **IT support and cybersecurity internships**.
+looking for **Cybersecurity or IT internships!**.
 
 ## Projects
 
